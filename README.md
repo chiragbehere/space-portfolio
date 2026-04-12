@@ -73,6 +73,7 @@ space-portfolio/
   |- package-lock.json
   |- package.json
   |- postcss.config.js
+  |- Profile (4).pdf
   |- tailwind.config.ts
   |- tsconfig.json
 ```
